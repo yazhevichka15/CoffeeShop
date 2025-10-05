@@ -1,0 +1,55 @@
+.errorContainer {
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 70vh;
+    padding: 2rem;
+    text-align: center;
+}
+
+.errorCode {
+    font-size: 8rem;
+    font-weight: 900;
+    color: var(--dark-green);
+    margin: 0;
+    line-height: 1;
+}
+
+.errorMessage {
+    font-size: 1.2rem;
+    color: #666;
+    max-width: 500px;
+    margin: 2rem 0;
+    line-height: 1.6;
+}
+
+.catImage {
+    width: 100px;
+    height: auto;
+    margin-top: 2rem;
+    opacity: 0.8;
+}
+
+a {
+    color: var(--dark-green);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+@media (max-width: 768px) {
+    .errorCode {
+        font-size: 6rem;
+    }
+
+    .errorMessage {
+        font-size: 1.1rem;
+        margin: 1.5rem 0;
+    }
+
+    .catImage {
+        width: 80px;
+        margin-top: 1.5rem;
+    }
+}

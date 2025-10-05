@@ -1,0 +1,81 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --light-green: hsl(120, 50%, 95%);
+    --dark-green: hsl(166, 95%, 12%);
+    --green: hsl(166, 56%, 18%);
+    --translucent-green: hsl(167, 19%, 52%);
+    --white: #fff;
+    --translucent-white: rgba(255, 255, 255, 0.1);
+    --gray: #d8d8d8;
+    --red: #ff6b6b;
+
+    font-family: "Montserrat", sans-serif;
+    background-color: var(--light-green);
+    color-scheme: light dark;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.storePage {
+    min-height: 100vh;
+    background-color: var(--light-green);
+    padding: 1rem 5rem;
+}
+
+.storeTitle {
+    text-align: center;
+    font-size: 3rem;
+    color: hsl(166, 56%, 18%);
+    margin-bottom: 2rem;
+    text-shadow: 2px 2px 1px rgba(0, 0, 0, 0.3);
+}
+
+.store {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+@media (max-width: 768px) {
+    .storePage {
+        padding: 1rem;
+    }
+
+    .storeTitle {
+        font-size: 2.5rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .store {
+        grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+        gap: 1.5rem;
+        padding: 0 0.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .storePage {
+        padding: 0.5rem;
+    }
+
+    .title {
+        font-size: 2rem;
+        margin-bottom: 1rem;
+    }
+
+    .storeGrid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+        padding: 0;
+    }
+}
